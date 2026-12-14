@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "validation",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["wrangler", "dev", "--port", "8791", "--persist-to", ".wrangler/validation"],
+      "port": 8791
+    }
+  ]
+}

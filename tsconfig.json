@@ -1,0 +1,26 @@
+{
+  "extends": "@julr/tooling-configs/tsconfigs/tsconfig.base",
+  "compilerOptions": {
+    "target": "ES2024",
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noEmit": true,
+    "erasableSyntaxOnly": true,
+    "types": ["node"],
+    "checkJs": false
+  },
+  "include": [
+    ".storybook",
+    "src",
+    "frontend",
+    "scripts",
+    "test",
+    "vite.config.ts",
+    "alchemy.run.ts",
+    "stacks",
+    "worker-configuration.d.ts"
+  ]
+}

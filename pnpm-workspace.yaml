@@ -1,0 +1,9 @@
+allowBuilds:
+  '@astryxdesign/cli': false
+  '@astryxdesign/core': false
+  '@parcel/watcher': false
+  esbuild: true
+  workerd: true
+
+overrides:
+  ws: ^8.23.1
